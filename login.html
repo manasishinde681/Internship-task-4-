@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Login System</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Login System</h1>
+
+        <div id="registerForm">
+            <h2>Register</h2>
+            <input type="text" id="regUsername" placeholder="Username" required>
+            <input type="password" id="regPassword" placeholder="Password" required>
+            <button onclick="registerUser()">Register</button>
+            <p>Already have an account? <span onclick="showLogin()">Login here</span></p>
+        </div>
+
+        <div id="loginForm" style="display:none;">
+            <h2>Login</h2>
+            <input type="text" id="loginUsername" placeholder="Username" required>
+            <input type="password" id="loginPassword" placeholder="Password" required>
+            <button onclick="loginUser()">Login</button>
+            <p>Don't have an account? <span onclick="showRegister()">Register here</span></p>
+        </div>
+
+        <div id="dashboard" style="display:none;">
+            <h2>Welcome, <span id="userDisplay"></span>!</h2>
+            <p>You are now logged in.</p>
+            <button onclick="logoutUser()">Logout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
